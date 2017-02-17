@@ -1,7 +1,7 @@
 **Sample Dataset Column Key**
 TTL - Time To Live
 
-* Col - G = Provider
+* Col - G = Operator
 * Col - N = Start Provider
 * Col - O = Start Provider Hops
 * Col - Q = First ISP Name
