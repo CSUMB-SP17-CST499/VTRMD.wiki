@@ -5,5 +5,6 @@ Computer Science major, emphasis in software engineering.
 
 ![meow](https://avatars1.githubusercontent.com/u/13353318?v=3&u=fc2c3d25d95b96c721852407bda0e188a5c09d08&s=400) 
 ### Richard Isom | risom@csumb.edu | 831.216.8650
+Computer Science, Software Engineering Concentration
 ### Daniel Perez (Team Leader)
 ### Brandon Saletta
