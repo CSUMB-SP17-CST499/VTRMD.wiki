@@ -1,6 +1,6 @@
 ## Members of the Team
 ### Richard Ciampa
-    [email] rciampa@csumb.edu
+    [email](mailto:rciampa@csumb.edu)
 ### Richard Isom
 ### Daniel Perez (Team Leader)
 ### Brandon Saletta
