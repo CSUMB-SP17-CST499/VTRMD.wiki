@@ -3,6 +3,6 @@
 ### Richard Ciampa | rciampa@csumb.edu | 831.275.5477
 Computer Science major, emphasis in software engineering.
  
-### Richard Isom
+### Richard Isom | risom@csumb.edu | 831.216.8650
 ### Daniel Perez (Team Leader)
 ### Brandon Saletta
