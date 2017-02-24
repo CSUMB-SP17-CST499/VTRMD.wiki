@@ -7,3 +7,6 @@
 ### Plotting of testing data
 ![test data plot](http://i65.tinypic.com/28u18vr.png)
 ![byunMockup](https://exp.draw.io/ImageExport4/export)
+
+### Hops from test data
+![test boxplot](http://i66.tinypic.com/2885z6r.png)
