@@ -39,3 +39,25 @@ None required
 ### cwStartISP
 None required
 
+### cwStartHops
+None required
+
+### cwStartRTT
+None required
+
+### cwTnISP1
+None required
+
+### cwTnHops1
+None required
+
+### cwTnRTT1
+Transform: None required
+
+### cwTnISP2
+Transform: None required
+Note: The field holds data represented by symbols, mainly * and standard text.
+
+Tableau data type: String
+
+### 
