@@ -80,3 +80,11 @@ Note: The field holds data represented by symbols, mainly * and standard text.
 Tableau data type: String
 
 ***
+### cwTnHops2
+Transform: (String) Text in record rows deleted.
+
+Tableau data type: Number(whole)
+
+***
+### cwTnRTT2
+Transform: 
