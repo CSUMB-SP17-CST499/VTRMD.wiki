@@ -81,7 +81,7 @@ Tableau data type: String
 
 ***
 ### cwTnHops2
-Transform: (String) Text in record rows deleted.
+Transform: (String) Non-numeral text in record rows deleted.
 
 Tableau data type: Number(whole)
 
