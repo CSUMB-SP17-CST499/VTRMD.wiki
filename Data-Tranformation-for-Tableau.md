@@ -87,4 +87,6 @@ Tableau data type: Number(whole)
 
 ***
 ### cwTnRTT2
-Transform: 
+Transform: (String) Non-numeral text in record rows deleted.
+
+Tableau data type: Number(Decimal)
