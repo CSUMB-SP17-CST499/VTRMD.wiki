@@ -1,1 +1,1 @@
-![this will change when we make a logo](something.com)
+![LOGO](https://raw.githubusercontent.com/CSUMB-SP17-CST499/VTRMD/master/LOGO%20version%201.bmp)
