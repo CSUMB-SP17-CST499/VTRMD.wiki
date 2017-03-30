@@ -15,3 +15,5 @@
 ![test boxplot](http://i66.tinypic.com/2885z6r.png)
 ## East Coast
 ![test eastcoast](http://i66.tinypic.com/x6ddsy.png)
+## Test Viz
+![testData](http://i68.tinypic.com/2n0j69y.png)
